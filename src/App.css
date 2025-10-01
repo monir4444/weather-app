@@ -1,0 +1,17 @@
+body{
+    background-image: url(../img/clouds-3488632_1920-1742940129.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.App{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+h1{
+    font-size: 50px;
+    color: rgb(75, 107, 109);
+}
+p{font-size: 30px;}
